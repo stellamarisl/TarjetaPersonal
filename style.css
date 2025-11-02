@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.roboto{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body{
+    font-family: roboto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+#contenedor-tarjeta{
+    position: relative;
+    overflow: visible;
+    width: 300px;
+    height: 400px;
+    background-color: #fff7d6;
+    border-radius: 16px;
+    box-shadow: 8px 8px 15px rgba(0,0,0,0.15);
+    
+    
+}
+
+#foto{
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%) translateY(0);
+    border-radius: 30px;
+    object-fit: cover;
+    width: 180px;
+    height: 180px;
+    transition: transform .35s, box-shadow .35s;
+}
+#contenedor-tarjeta:hover #foto{
+    transform: translateX(-50%) translateY(-18px) scale(1.08);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+
+}
+.datos{
+    margin-top: 140px;
+    text-align: center;
+}
+.datos h2{
+    font-size: 1.2 rem;
+    color: #222;
+}
+.datos p{
+    font-size: 0.9 rem;
+    color: #555;
+    margin-top: 6px;
+}
+#linkedin{
+    width: 60px;
+    height: 60px;
+    
+}
+
+#instagram{
+    width: 35px;
+    height: 35px;
+    margin-top: 12px;
+}
+
+#linkedin,
+#instagram{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+#linkedin:hover,
+#instagram:hover{
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+
+.redes{
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+    
+}
+.box-redes{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 0;
+    
+}
